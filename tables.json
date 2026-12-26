@@ -1,0 +1,56 @@
+[
+  {
+    "name": "horizons",
+    "path": "analysis/horizons.csv",
+    "rows": 10,
+    "columns": [
+      "segment",
+      "start",
+      "end",
+      "months",
+      "new_pct",
+      "renewal_pct",
+      "gap_pp"
+    ],
+    "sha256": "93e5de6043eb4709f5cfd1fef74bca2eca633933c1e094be6d887ca06867896b",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/main/analysis/horizons.csv"
+  },
+  {
+    "name": "paths",
+    "path": "analysis/paths.csv",
+    "rows": 4,
+    "columns": [
+      "segment",
+      "series",
+      "jan_nov_2025_pct",
+      "jan_nov_2026_pct",
+      "high_month",
+      "high_index",
+      "falling_steps_after_high",
+      "nov_vs_high_pct",
+      "to_high_pp",
+      "after_high_pp",
+      "november_yoy_pct"
+    ],
+    "sha256": "56940b0c5b28ca63d50aa5f2c8bfc195e99aab75d13a4af93e4c5bd43380c355",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/main/analysis/paths.csv"
+  },
+  {
+    "name": "turns",
+    "path": "analysis/turns.csv",
+    "rows": 22,
+    "columns": [
+      "segment",
+      "month",
+      "new_yoy_pct",
+      "renewal_yoy_pct",
+      "gap_pp",
+      "low_half_tick_pp",
+      "high_half_tick_pp",
+      "low_one_tick_pp",
+      "high_one_tick_pp"
+    ],
+    "sha256": "02d7f6e9d93273cf4867d0024b837f4ce2de1f18770179d989746dc364ceec26",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/main/analysis/turns.csv"
+  }
+]

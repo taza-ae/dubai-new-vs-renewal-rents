@@ -1,8 +1,8 @@
 {
   "name": "dubai-new-vs-renewal-rents",
-  "title": "Dubai rent growth for new leases and renewals",
-  "description": "Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months.",
-  "version": "1.0.0",
+  "title": "Why Dubai’s new villa rent index ended a year almost flat",
+  "description": "The new villa lease index reached 112.88 in April and fell to 110.47 by November 2026. A year earlier it stood at 110.45.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/dubai-new-vs-renewal-rents",
   "keywords": [
     "Dubai",

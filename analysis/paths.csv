@@ -1,0 +1,5 @@
+segment,series,jan_nov_2025_pct,jan_nov_2026_pct,high_month,high_index,falling_steps_after_high,nov_vs_high_pct,to_high_pp,after_high_pp,november_yoy_pct
+units,new,7.34075,0.19028,2026-05,117.48,6,-1.39598,3.13405,-1.43973,1.69432
+units,renewal,5.28277,3.60927,2026-11,115.4,0,0.0,4.70919,0.0,4.70919
+villas,new,5.72413,-1.07459,2026-04,112.88,7,-2.13501,2.20009,-2.18198,0.01811
+villas,renewal,5.60369,5.36676,2026-11,119.37,0,0.0,6.45679,0.0,6.45679

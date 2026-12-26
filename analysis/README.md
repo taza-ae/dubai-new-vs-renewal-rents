@@ -1,0 +1,9 @@
+# Reading four index series
+
+Run `python3 analysis/reproduce.py --check` from the root with Python 3.9 or later. Drop `--check` to regenerate. The script only reads the four published levels per row in [data.csv](../data.csv) to calculate the figures, then checks all 66 derived rate and gap fields there. Use the root build check to verify that input against the pinned publication.
+
+* [turns.csv](turns.csv) gives 100 × (current ÷ year ago − 1) for each contract type and the new rate less the renewal rate in percentage points. For the upper bound, raise the current new index and the year-ago renewal index by the tolerance, and lower the other two. Reverse those changes for the lower bound. The monotonicity of the two positive ratios makes these the extremes. Half and full steps mean 0.005 and 0.01 index points respectively. These are deterministic bounds under stated perturbations, without statistical coverage claims.
+* [horizons.csv](horizons.csv) compares November 2026 with five earlier monthly observations. A three-month interval runs from the August reading to November. A ten-month interval starts in January.
+* [paths.csv](paths.csv) reports January–November moves for each year and the highest available level in January–November 2026. The peak drawdown uses the high as denominator. Contributions to November annual growth use the previous November level throughout. The script checks both the additive decomposition and the identity linking the January annual growth factor to the November factor through the two January–November moves.
+
+Source is the Dubai Data and Statistics Establishment, Ejari Residential Rent Price Index, table 250159075, 2024 = 100, via [Taza’s public series](https://github.com/taza-ae/dubai-official-indices/tree/b62835356dadf3fa8215a5c6a2e53d41ebbc6532). See [terms](../NOTICE.md).

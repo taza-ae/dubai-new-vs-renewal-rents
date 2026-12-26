@@ -1,0 +1,32 @@
+{
+  "title": "Why Dubai’s new villa rent index ended a year almost flat",
+  "description": "<p><strong>The new villa lease index reached 112.88 in April and fell to 110.47 by November 2026. A year earlier it stood at 110.45.</strong></p><p>Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months. For villas, the renewal growth rate first overtook the new-lease rate in March in this series. In the units series the order changed in July, when the rates were within 0.04 percentage points. By November, units showed 1.69% growth for new leases and 4.71% for renewals.</p><p>For each DDSE segment and contract type compute 100 × (current index ÷ same month one year earlier − 1). Subtract renewal growth from new-lease growth before rounding. Positive values mean new rents grew faster. The source starts in January 2025, so the first year-on-year observation is January 2026. Keep DDSE’s units and villas categories separate.</p><p>These are annual changes in separate indices. They cannot tell a tenant which contract costs less, what increase is permitted or what will happen next. The first crossover month is sensitive to small revisions.</p><p>This edition includes 22 core rows, 3 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-new-vs-renewal-rents\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-new-vs-renewal-rents\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Dubai Data and Statistics Establishment · Ejari rent index. Code: MIT. Data: Dubai Open Data Licence. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "rent index",
+    "Ejari",
+    "renewals",
+    "villas",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-new-vs-renewal-rents",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

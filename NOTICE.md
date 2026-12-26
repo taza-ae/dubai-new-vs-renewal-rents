@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Dubai rent growth for new leases and renewals, v1.0.0. Source data: Dubai Data and Statistics Establishment · Ejari rent index.
+> Taza (https://taza.ae), Why Dubai’s new villa rent index ended a year almost flat, v1.1.0. Source data: Dubai Data and Statistics Establishment · Ejari rent index.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

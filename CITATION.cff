@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite this release and credit the original data providers listed in NOTICE.md."
 type: software
-title: "Dubai rent growth for new leases and renewals"
-abstract: "Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months. These are annual changes in separate indices. They cannot tell a tenant which contract costs less, what increase is permitted or what will happen next. The first crossover month is sensitive to small revisions. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+title: "Why Dubai’s new villa rent index ended a year almost flat"
+abstract: "The new villa lease index reached 112.88 in April and fell to 110.47 by November 2026. A year earlier it stood at 110.45. Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months. These are annual changes in separate indices. They cannot tell a tenant which contract costs less, what increase is permitted or what will happen next. The first crossover month is sensitive to small revisions. Code: MIT. Please see NOTICE.md for the separate terms for artwork and data."
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/taza-ae/dubai-new-vs-renewal-rents"
 url: "https://github.com/taza-ae/dubai-new-vs-renewal-rents"
