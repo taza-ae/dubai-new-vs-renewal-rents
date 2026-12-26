@@ -1,0 +1,35 @@
+{
+  "id": "dubai-new-vs-renewal-rents",
+  "title": "Dubai rent growth for new leases and renewals",
+  "edition": "1.0.0",
+  "coverage": "Jan – Nov 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-new-vs-renewal-rents",
+  "credit": "Taza (https://taza.ae), Dubai rent growth for new leases and renewals, v1.0.0. Source data: Dubai Data and Statistics Establishment · Ejari rent index.",
+  "provider": "Dubai Data and Statistics Establishment · Ejari rent index",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-new-vs-renewal-rents/blob/v1.0.0/NOTICE.md",
+  "summary": "Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months.",
+  "context": "For villas, the renewal growth rate first overtook the new-lease rate in March in this series. In the units series the order changed in July, when the rates were within 0.04 percentage points. By November, units showed 1.69% growth for new leases and 4.71% for renewals.",
+  "limitations": "These are annual changes in separate indices. They cannot tell a tenant which contract costs less, what increase is permitted or what will happen next. The first crossover month is sensitive to small revisions.",
+  "method": "For each DDSE segment and contract type compute 100 × (current index ÷ same month one year earlier − 1). Subtract renewal growth from new-lease growth before rounding. Positive values mean new rents grew faster. The source starts in January 2025, so the first year-on-year observation is January 2026. Keep DDSE’s units and villas categories separate.",
+  "summary_ar": "في نوفمبر ٢٠٢٦ ارتفع مؤشر إيجارات الفلل للعقود الجديدة بنحو ٠٫٠٢٪ سنوياً، مقابل ٦٫٤٦٪ للتجديدات. المقارنة لمعدلات النمو.",
+  "rows": 22,
+  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/v1.0.0/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/v1.0.0/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/v1.0.0/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/v1.0.0/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-new-vs-renewal-rents/v1.0.0/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/embed.html",
+  "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/embed.html\" title=\"Dubai rent growth for new leases and renewals\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
+  "inputs": [
+    {
+      "repository": "https://github.com/taza-ae/dubai-official-indices",
+      "revision": "b62835356dadf3fa8215a5c6a2e53d41ebbc6532",
+      "path": "data/indices_rebased.csv",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-official-indices/b62835356dadf3fa8215a5c6a2e53d41ebbc6532/data/indices_rebased.csv",
+      "sha256": "1eccf96d886fc449a638928ef8c9250326a820b7b6b7165e8d2225e46439e286"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/dubai-official-indices",
+    "revision": "b62835356dadf3fa8215a5c6a2e53d41ebbc6532",
+    "path": "data/indices_rebased.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-official-indices/b62835356dadf3fa8215a5c6a2e53d41ebbc6532/data/indices_rebased.csv",
+    "sha256": "1eccf96d886fc449a638928ef8c9250326a820b7b6b7165e8d2225e46439e286"
+  }
+]

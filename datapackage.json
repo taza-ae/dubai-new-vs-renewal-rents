@@ -1,0 +1,121 @@
+{
+  "name": "dubai-new-vs-renewal-rents",
+  "title": "Dubai rent growth for new leases and renewals",
+  "description": "Dubai’s new villa rent index barely moved in the year to November 2026, up 0.02%. The renewal index rose 6.46% over the same twelve months.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-new-vs-renewal-rents",
+  "keywords": [
+    "Dubai",
+    "rent index",
+    "Ejari",
+    "renewals",
+    "villas"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-official-indices",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-official-indices/b62835356dadf3fa8215a5c6a2e53d41ebbc6532/data/indices_rebased.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-new-vs-renewal-rents",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "Dubai Open Data Licence",
+          "path": "https://data.dubai/"
+        }
+      ],
+      "hash": "sha256:645da5123ff173d1a310b89643cfd8a02f722abe92095a7b8d03146951c5d4f7",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Comparison month",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "DDSE series category",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "new_now",
+            "type": "number",
+            "description": "New lease index",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "new_year_ago",
+            "type": "number",
+            "description": "New lease index one year earlier",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "renewal_now",
+            "type": "number",
+            "description": "Renewal index",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "renewal_year_ago",
+            "type": "number",
+            "description": "Renewal index one year earlier",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "new_yoy_pct",
+            "type": "number",
+            "description": "New leases, annual % change",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "renewal_yoy_pct",
+            "type": "number",
+            "description": "Renewals, annual % change",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "new_minus_renewal_pp",
+            "type": "number",
+            "description": "Growth difference in percentage points",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
