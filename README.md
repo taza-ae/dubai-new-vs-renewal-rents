@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-new-vs-renewal-rents&utm_content=cover"><img src="cover.jpg" alt="The new villa lease index reached 112.88 in April and fell to 110.47 by November 2026. A year earlier it stood at 110.45." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-new-vs-renewal-rents/?utm_source=github&utm_medium=referral&utm_campaign=dubai-new-vs-renewal-rents&utm_content=cover"><img src="cover.jpg" alt="The new villa lease index reached 112.88 in April and fell to 110.47 by November 2026. A year earlier it stood at 110.45." width="100%"></a></p>
 
 # Why Dubai’s new villa rent index ended a year almost flat
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669076.svg)](https://doi.org/10.5281/zenodo.25669076) &nbsp; **Jan – Nov 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669076.svg)](https://doi.org/10.5281/zenodo.25669076) &nbsp; **Jan – Nov 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-new-vs-renewal-rents/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-new-vs-renewal-rents/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-new-vs-renewal-rents) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
